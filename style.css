@@ -1,63 +1,51 @@
-body {
-    box-sizing: border-box;
+.hero-gradient {
+    background: linear-gradient(to right, #2a2a2a, #4a4a4a);
   }
   
-  /* Fundo gradiente da seção hero */
-  .hero-gradient {
-    background: linear-gradient(135deg, #2e2e2e 0%, #5a5a5a 100%);
+  .btn-comprar, .btn-frete, .btn-enviar {
+    background-color: #2a2a2a;
+    color: white;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
   }
   
-  /* Cartões dos produtos */
-  .card-hover {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  .btn-comprar:hover, .btn-frete:hover, .btn-enviar:hover {
+    background-color: #4a4a4a;
+  }
+  
+  .btn-comprar {
+    padding: 0.75rem 1.5rem;
+  }
+  
+  .btn-frete {
+    padding: 0.5rem 1rem;
+  }
+  
+  .btn-enviar {
+    width: 100%;
+    padding: 1rem 2rem;
+  }
+  
+  .input-cep {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
   }
   
   .card-hover:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease-in-out;
   }
   
-  /* Botões personalizados */
-  .btn-comprar,
-  .btn-frete,
-  .btn-enviar {
-    background-color: #2e2e2e;
-    color: white;
-    padding: 0.6rem 1rem;
-    border-radius: 0.5rem;
-    transition: background 0.2s;
-    font-weight: 500;
-  }
+
+  .bg-case-trombone {
+    
+    background-image: url('./case');
   
-  .btn-comprar:hover,
-  .btn-frete:hover,
-  .btn-enviar:hover {
-    background-color: #444;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
   }
-  
-  /* Inputs */
-  .input-cep {
-    width: 100%;
-    padding: 0.6rem 1rem;
-    border: 1px solid #ccc;
-    border-radius: 0.5rem;
-    outline: none;
-  }
-  
-  .input-cep:focus {
-    border-color: #777;
-  }
-  
-  /* Ícones de contato */
-  .icon {
-    width: 3rem;
-    height: 3rem;
-    background: #2e2e2e;
-    color: white;
-    border-radius: 0.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.5rem;
-  }
-  
