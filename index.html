@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nome da Marca - Cases Premium para Instrumentos</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-neutral-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center">
+          <span class="text-white text-xl font-bold">🎵</span>
+        </div>
+        <h1 class="text-2xl font-bold tracking-tight">Nome da Marca</h1>
+      </div>
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="#home" class="hover:text-neutral-600 transition-colors">Início</a>
+        <a href="#produtos" class="hover:text-neutral-600 transition-colors">Produtos</a>
+        <a href="#sobre" class="hover:text-neutral-600 transition-colors">Sobre</a>
+        <a href="#contato" class="hover:text-neutral-600 transition-colors">Contato</a>
+      </nav>
+      <a href="#contato"
+        class="bg-neutral-800 text-white px-6 py-2 rounded-lg hover:bg-neutral-700 transition-colors">Fale
+        Conosco</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero-gradient text-white py-20 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-6">Cases de Alta Qualidade</h2>
+      <p class="text-lg max-w-2xl mx-auto mb-8">
+        Proteja seus instrumentos com estilo. Cases sob medida, com acabamento
+        artesanal e design minimalista.
+      </p>
+      <a href="#produtos"
+        class="bg-white text-neutral-800 px-8 py-3 rounded-lg font-semibold hover:bg-neutral-200 transition-colors">Ver
+        Produtos</a>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="py-20">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <h3 class="text-4xl font-bold mb-4">Nossos Produtos</h3>
+        <p class="text-gray-500 max-w-2xl mx-auto">
+          Cases elegantes, resistentes e feitos para durar. Escolha o ideal para
+          seu instrumento.
+        </p>
+      </div>
+  
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+            <div class="h-48 bg-neutral-200 flex items-center justify-center text-6xl">🎸</div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">Case para Guitarra</h4>
+              <p class="text-gray-600 mb-4">
+                Estrutura rígida, interior acolchoado e acabamento em couro
+                ecológico.
+              </p>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-2xl font-bold text-neutral-800">R$ 349</span>
+                <button class="btn-comprar" onclick="comprar('Case para Guitarra')">Comprar</button>
+              </div>
+              <div class="border-t pt-3">
+                <label class="text-gray-700 text-sm">Calcular Frete:</label>
+                <div class="flex mt-2 space-x-2">
+                  <input type="text" id="cep1" placeholder="Digite seu CEP"
+                    class="input-cep" />
+                  <button onclick="calcularFrete('cep1', 'resultadoFrete1')" class="btn-frete">Calcular</button>
+                </div>
+                <p id="resultadoFrete1" class="text-sm text-gray-600 mt-2"></p>
+              </div>
+            </div>
+        </div>
+  
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+            <div class="h-48 bg-neutral-200 flex items-center justify-center text-6xl">🎹</div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold mb-2">Case para Teclado</h4>
+              <p class="text-gray-600 mb-4">
+                Case leve com rodas e alças reforçadas. Ideal para transporte
+                profissional.
+              </p>
+              <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-neutral-800">R$ 499</span>
+                <button class="btn-comprar" onclick="comprar('Case para Teclado')">Comprar</button>
+              </div>
+              <div class="border-t pt-3">
+                  <label class="text-gray-700 text-sm">Calcular Frete:</label>
+                  <div class="flex mt-2 space-x-2">
+                    <input type="text" id="cep2" placeholder="Digite seu CEP"
+                      class="input-cep" />
+                    <button onclick="calcularFrete('cep2', 'resultadoFrete2')" class="btn-frete">Calcular</button>
+                  </div>
+                  <p id="resultadoFrete2" class="text-sm text-gray-600 mt-2"></p>
+                </div>
+            </div>
+        </div>
+  
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+          <div class="h-48 bg-neutral-200 flex items-center justify-center text-6xl">🎺</div> <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Case para Trombone</h4>
+            <p class="text-gray-600 mb-4">
+              Estrutura reforçada com interior moldado para um encaixe perfeito.
+            </p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-neutral-800">R$ 429</span>
+              <button class="btn-comprar" onclick="comprar('Case para Trombone')">Comprar</button> </div>
+            <div class="border-t pt-3">
+                <label class="text-gray-700 text-sm">Calcular Frete:</label>
+                <div class="flex mt-2 space-x-2">
+                  <input type="text" id="cep3" placeholder="Digite seu CEP"
+                    class="input-cep" />
+                  <button onclick="calcularFrete('cep3', 'resultadoFrete3')" class="btn-frete">Calcular</button>
+                </div>
+                <p id="resultadoFrete3" class="text-sm text-gray-600 mt-2"></p> </div>
+          </div>
+        </div>
+  
+      </div> </div>
+  </section>
+  <!-- Sobre -->
+  <section id="sobre" class="bg-white py-20">
+    <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h3 class="text-4xl font-bold mb-6">Sobre Nós</h3>
+        <p class="text-gray-600 mb-6">
+          Somos especialistas em cases para instrumentos há mais de 10 anos.
+          Cada produto é feito com atenção ao detalhe, priorizando segurança,
+          durabilidade e estética.
+        </p>
+        <p class="text-gray-600">
+          Trabalhamos com músicos de todo o Brasil, oferecendo personalização
+          total para qualquer tipo de instrumento.
+        </p>
+      </div>
+      <div class="bg-neutral-800 text-white p-10 rounded-2xl text-center">
+        <div class="text-6xl mb-4">🏆</div>
+        <h4 class="text-2xl font-bold mb-2">Mais de 5.000 cases vendidos</h4>
+        <p class="text-gray-300">Clientes satisfeitos em todo o país.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="bg-neutral-100 py-20">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12">
+        <h3 class="text-4xl font-bold mb-4">Fale Conosco</h3>
+        <p class="text-gray-600 text-lg">Solicite um orçamento ou tire suas dúvidas.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+        <div class="space-y-6">
+          <div class="flex items-center space-x-4">
+            <div class="icon">📱</div>
+            <div>
+              <h4 class="font-semibold text-gray-800">WhatsApp</h4>
+              <p class="text-gray-600">(00) 00000-0000</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4">
+            <div class="icon">📷</div>
+            <div>
+              <h4 class="font-semibold text-gray-800">Instagram</h4>
+              <p class="text-gray-600">@nomedamarca</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-4">
+            <div class="icon">📘</div>
+            <div>
+              <h4 class="font-semibold text-gray-800">Facebook</h4>
+              <p class="text-gray-600">/nomedamarca</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="bg-white rounded-xl shadow-lg p-8" onsubmit="enviarMensagem(event)">
+          <div class="space-y-6">
+            <div>
+              <label class="block text-gray-700 mb-2">Nome</label>
+              <input type="text" class="w-full border px-4 py-3 rounded-lg" required />
+            </div>
+            <div>
+              <label class="block text-gray-700 mb-2">E-mail</label>
+              <input type="email" class="w-full border px-4 py-3 rounded-lg" required />
+            </div>
+            <div>
+              <label class="block text-gray-700 mb-2">Mensagem</label>
+              <textarea rows="4" class="w-full border px-4 py-3 rounded-lg"
+                placeholder="Descreva sua necessidade..."></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-neutral-900 text-gray-300 py-12">
+    <div class="container mx-auto px-6 text-center">
+      <div class="mb-6">
+        <h4 class="text-lg font-semibold">© 2025 Nome da Marca</h4>
+        <p class="text-gray-500">Todos os direitos reservados.</p>
+      </div>
+      <div class="flex justify-center space-x-6">
+        <a href="#" class="hover:text-white">📘</a>
+        <a href="#" class="hover:text-white">📷</a>
+        <a href="#" class="hover:text-white">📱</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
