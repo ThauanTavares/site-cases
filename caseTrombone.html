@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nome da Marca - Case para Trombone</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-neutral-50 text-gray-800">
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center">
+          <span class="text-white text-xl font-bold">🎵</span>
+        </div>
+        <a href="index.html" class="text-2xl font-bold tracking-tight">Nome da Marca</a>
+      </div>
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="index.html#home" class="hover:text-neutral-600 transition-colors">Início</a>
+        <a href="index.html#produtos" class="hover:text-neutral-600 transition-colors">Produtos</a>
+        <a href="index.html#sobre" class="hover:text-neutral-600 transition-colors">Sobre</a>
+        <a href="index.html#contato" class="hover:text-neutral-600 transition-colors">Contato</a>
+      </nav>
+      <a href="index.html#contato"
+        class="bg-neutral-800 text-white px-6 py-2 rounded-lg hover:bg-neutral-700 transition-colors">Fale
+        Conosco</a>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-6 py-12">
+    <div class="grid md:grid-cols-2 gap-12">
+      <div>
+        <img id="main-image" src="./case" alt="Case para Trombone - Imagem Principal" class="w-full h-96 object-cover rounded-lg mb-4">
+        
+        <div class="grid grid-cols-4 gap-4">
+          <img src="./case" alt="Miniatura 1" class="w-full h-24 object-cover rounded-lg cursor-pointer" onmouseover="changeImage('./case')">
+          
+          <img src="casetrombone2.jpeg" alt="Miniatura 2" class="w-full h-24 object-cover rounded-lg cursor-pointer bg-neutral-200" onmouseover="changeImage('./casetrombone2.jpeg')">
+          
+          <img src="casetrombone3" alt="Miniatura 3" class="w-full h-24 object-cover rounded-lg cursor-pointer bg-neutral-200" onmouseover="changeImage('casetrombone3')">
+          
+          <img src="inserir3.jpg" alt="Miniatura 4" class="w-full h-24 object-cover rounded-lg cursor-pointer bg-neutral-200" onmouseover="changeImage('URL_DA_SUA_IMAGEM_4.jpg')">
+        </div>
+      </div>
+      
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Case para Trombone</h2>
+        <p class="text-gray-600 mb-6">
+          Estrutura reforçada com interior moldado para um encaixe perfeito. Ideal para músicos que buscam a máxima proteção para seu instrumento.
+        </p>
+        <span class="text-3xl font-bold text-neutral-800 mb-6 block">R$ 429</span>
+        <div class="border-t pt-6">
+          <label class="text-gray-700 text-sm">Calcular Frete:</label>
+          <div class="flex mt-2 space-x-2">
+            <input type="text" id="cep-produto" placeholder="Digite seu CEP" class="input-cep" />
+            <button onclick="calcularFrete('cep-produto', 'resultado-frete-produto')" class="btn-frete">Calcular</button>
+          </div>
+          <p id="resultado-frete-produto" class="text-sm text-gray-600 mt-2"></p>
+        </div>
+        <div class="mt-6 space-y-3">
+          <button class="btn-comprar w-full" onclick="comprarPeloWhatsApp('Case para Trombone', 'resultado-frete-produto')">Comprar via WhatsApp</button>
+          <button class="btn-comprar w-full" onclick="comprarPeloSite()">Comprar pelo Site</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-neutral-900 text-gray-300 py-12">
+    <div class="container mx-auto px-6 text-center">
+      <div class="mb-6">
+        <h4 class="text-lg font-semibold">© 2025 Nome da Marca</h4>
+        <p class="text-gray-500">Todos os direitos reservados.</p>
+      </div>
+      <div class="flex justify-center space-x-6">
+        <a href="#" class="hover:text-white">📘</a>
+        <a href="#" class="hover:text-white">📷</a>
+        <a href="#" class="hover:text-white">📱</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
